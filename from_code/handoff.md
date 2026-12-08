@@ -66,7 +66,7 @@ Each cloud session starts as a fresh container with no data and no R. Do this fi
   - report text and figures CC BY 4.0 (`LICENSE-report`, both authors);
   - no change needed for later papers with other co-authors.
 - **Release:**
-  - v0.1.0 published on GitHub; tag `v0.1.0` = `9c3c5fe`;
+  - v0.1.0 published on GitHub; tag `v0.1.0` = `28dbf42` (was `9c3c5fe` before the 2026-12-07 history rewrite that set every commit's author to QW and removed the Claude trailers);
   - the first attempt (`v1.0.0`) failed on Zenodo ("Citation metadata load failed"), and the user deleted it;
   - `.zenodo.json` fixed it;
   - Zenodo DOI **10.5281/zenodo.24407221**, now in the README badge, "How to cite", `CITATION.cff` and the report.
