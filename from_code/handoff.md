@@ -26,7 +26,7 @@ Each cloud session starts as a fresh container with no data and no R. Do this fi
   - how this study used each, with their correlations and paths;
   - a comparison with the PISA 2018 financial literacy OTL items (FL164, FL166, FL165, FL150, FL151). They are similar in kind, not the same measures: school-only and last 12 months, and FL164 has no foils.
 - Open: the 2018 financial literacy index names and scaling (check the PISA 2018 codebook), and the ST61 pure/applied item split (check the PISA 2012 codebook).
-- This session also answered a question about the Phase B multilevel plan. `from_code/phase_b_plan.md` (session 9) holds the plan.
+- This session also answered a question about the Phase B multilevel plan. `from_code/phase_b_plan.md` (added 2026-11-20) holds the plan.
 
 ## Session 9 (2026-11-25): EdArXiv preprint DOI recorded
 - EdArXiv accepted the report: **doi:10.35542/osf.io/xsv5g_v1**.
