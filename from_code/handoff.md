@@ -20,14 +20,6 @@ Each cloud session starts as a fresh container with no data and no R. Do this fi
 
    zenodo.org, orcid.org, doi.org and DataCite are blocked.
 
-## Session 10 (2026-12-10): OTL note, PISA 2012 vs. PISA 2018 financial literacy
-- New: `from_code/pisa_otl_note.md`. It covers:
-  - the five PISA 2012 mathematics OTL measures (FAMCON, FAMCONC, EXPUREM, EXAPPLM and the ST73–76 problem types, our `OTL_PT`), with item wording checked against the US questionnaire Forms A and C;
-  - how this study used each, with their correlations and paths;
-  - a comparison with the PISA 2018 financial literacy OTL items (FL164, FL166, FL165, FL150, FL151). They are similar in kind, not the same measures: school-only and last 12 months, and FL164 has no foils.
-- Open: the 2018 financial literacy index names and scaling (check the PISA 2018 codebook), and the ST61 pure/applied item split (check the PISA 2012 codebook).
-- This session also answered a question about the Phase B multilevel plan. `from_code/phase_b_plan.md` (added 2026-11-20) holds the plan.
-
 ## Session 9 (2026-11-25): EdArXiv preprint DOI recorded
 - EdArXiv accepted the report: **doi:10.35542/osf.io/xsv5g_v1**.
 - Added on branch `claude/pisa-reading` (restarted from `main`):
